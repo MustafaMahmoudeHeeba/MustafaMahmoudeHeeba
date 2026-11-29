@@ -62,8 +62,7 @@ BeautifulSoup · Scrapy · Requests · Selenium
 
 ### Tools
 
-Git · GitHub · Docker · VS Code
-
+Git · GitHub · Docker · Kubernetes
 ---
 
 ## 🎓 Education & Training
